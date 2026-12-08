@@ -1,0 +1,580 @@
+/* ===== BASIC SETTINGS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F6F0;
+    color: #20251F;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    width: 100%;
+    height: 80px;
+    padding: 0 8%;
+    background-color: #ffffff;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #183D32;
+}
+
+.logo span {
+    color: #B89A61;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #333333;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #B89A61;
+}
+
+.book-btn {
+    background-color: #183D32;
+    color: white;
+    padding: 12px 22px;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background-color: #B89A61;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content > p:first-child {
+    color: #D9BD82;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:nth-of-type(2) {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #eeeeee;
+}
+
+.primary-btn {
+    display: inline-block;
+    background-color: #B89A61;
+    color: white;
+    padding: 14px 25px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: #183D32;
+}
+
+/* ===== ABOUT SECTION ===== */
+
+.about {
+    text-align: center;
+    padding: 90px 10%;
+}
+
+.about h2,
+.rooms h2,
+.contact h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #183D32;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #777777;
+    line-height: 1.8;
+}
+
+/* ===== ROOMS SECTION ===== */
+
+.rooms {
+    padding: 80px 8%;
+    background-color: #EFEEE7;
+    text-align: center;
+}
+
+.room-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.room {
+    flex: 1;
+    background-color: white;
+    padding: 45px 20px;
+    border-bottom: 3px solid #B89A61;
+    transition: 0.3s;
+}
+
+.room:hover {
+    transform: translateY(-8px);
+}
+
+.room h3 {
+    color: #183D32;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.room p {
+    color: #B89A61;
+    font-weight: bold;
+}
+
+/* ===== CONTACT SECTION ===== */
+
+.contact {
+    background-color: #183D32;
+    color: white;
+    text-align: center;
+    padding: 90px 10%;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    color: #dddddd;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: #102B23;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .about,
+    .rooms,
+    .contact {
+        padding: 65px 6%;
+    }
+
+    .about h2,
+    .rooms h2,
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .room-container {
+        flex-direction: column;
+    }
+
+    .room {
+        padding: 35px 15px;
+    }
+
+}
+
+@media (max-width: 380px) {
+    .navbar nav {
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 26px;
+    color: #183D32;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        position: sticky;
+        top: 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: white;
+        padding: 20px;
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .book-btn {
+        display: inline-block;
+    }
+}
+
+.section-desc {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.room-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.room-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-7px);
+}
+
+.room-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.room-info {
+    padding: 20px;
+}
+
+.room-info h3 {
+    margin-bottom: 10px;
+    color: #243447;
+}
+
+.room-info p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.room-info h4 {
+    color: #b8860b;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .room-container {
+        grid-template-columns: 1fr;
+    }
+}
+.section-desc {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.room-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.room-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-7px);
+}
+
+.room-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.room-info {
+    padding: 20px;
+}
+
+.room-info h3 {
+    margin-bottom: 10px;
+    color: #243447;
+}
+
+.room-info p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.room-info h4 {
+    color: #b8860b;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .room-container {
+        grid-template-columns: 1fr;
+    }
+}
+.room-btn {
+    display: inline-block;
+    background: #b8860b;
+    color: white;
+    padding: 11px 22px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.room-btn:hover {
+    background: #243447;
+}
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: #243447;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-content h3 {
+    color: #b8860b;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+}
+.contact-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-card h3 {
+    color: #243447;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #666;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background: #128C7E;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+.footer {
+    background: #243447;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin: 12px 0;
+    color: #ddd;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #d6ad50;
+}
+
+.copyright {
+    font-size: 14px;
+}
